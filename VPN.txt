@@ -1,4 +1,4 @@
-#profile-title: ZL3YY ⚡
+#profile-title: ZL3YY VPN⚡
 #profile-traffic: 1 GB / ∞
 #profile-expiry: 2050
 #profile-count: 40
